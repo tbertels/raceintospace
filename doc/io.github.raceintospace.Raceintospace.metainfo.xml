@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop">
-  <id>org.raceintospace.Raceintospace.desktop</id>
+  <id>io.github.raceintospace.Raceintospace</id>
+  <provides>
+    <id>org.raceintospace.Raceintospace</id>
+  </provides>
+  <replaces>
+    <id>org.raceintospace.Raceintospace</id>
+  </replaces>
   <name>Race into Space</name>
   <summary>A game to relive the 1960s Space Race</summary>
-  <launchable type="desktop-id">raceintospace.desktop</launchable>
+  <launchable type="desktop-id">io.github.raceintospace.desktop</launchable>
   <url type="homepage">https://github.com/raceintospace/raceintospace</url>
   <url type="bugtracker">https://github.com/raceintospace/raceintospace/issues</url>
   <url type="help">https://github.com/raceintospace/raceintospace/blob/master/doc/manual/manual.md</url>

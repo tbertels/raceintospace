@@ -95,10 +95,9 @@ elseif(APPLE)
         execute_process(COMMAND codesign --sign - --force --deep \"\${CMAKE_INSTALL_PREFIX}/raceintospace.app\")
     ")
 else() # Linux
-    install(PROGRAMS icons/raceintospace.desktop DESTINATION share/applications)
-    install(FILES icons/raceintospace.xpm icons/raceintospace.png DESTINATION share/pixmaps)
-    install(FILES doc/org.raceintospace.Raceintospace.metainfo.xml
-        DESTINATION share/metainfo)
+    install(PROGRAMS icons/io.github.raceintospace.desktop DESTINATION share/applications)
+    install(FILES icons/io.github.raceintospace.xpm icons/io.github.raceintospace.png DESTINATION share/pixmaps)
+    install(FILES doc/io.github.raceintospace.Raceintospace.metainfo.xml DESTINATION share/metainfo)
     if(NOT DEFINED CPACK_GENERATOR)
         set(CPACK_GENERATOR TGZ)
     endif()

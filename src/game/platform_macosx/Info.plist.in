@@ -13,7 +13,7 @@
 	<key>CFBundleIconFile</key>
 	<string>moon</string>
 	<key>CFBundleIdentifier</key>
-	<string>org.raceintospace.RaceIntoSpace</string>
+	<string>io.github.raceintospace.RaceIntoSpace</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleShortVersionString</key>
@@ -64,7 +64,7 @@ hIO1NT2CJJt0nh2tebU=
 	<key>SmartCrashReports_CommentsTemplate</key>
 	<string>Please include your e-mail address if you wish to be contacted in regard to this crash.</string>
 	<key>SmartCrashReports_CompanyName</key>
-	<string>RaceIntoSpace.org</string>
+	<string>RaceIntoSpace.github.io</string>
 	<key>SmartCrashReports_URL</key>
 	<string>https://github.com/raceintospace/raceintospace/edit/master/src/game/platform_macosx/</string>
 </dict>

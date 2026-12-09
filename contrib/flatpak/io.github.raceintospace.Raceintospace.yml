@@ -1,10 +1,8 @@
-app-id: org.raceintospace.Raceintospace
+app-id: io.github.raceintospace.Raceintospace
 runtime: org.freedesktop.Platform
 runtime-version: '23.08'
 sdk: org.freedesktop.Sdk
 command: raceintospace
-rename-desktop-file: raceintospace.desktop
-rename-appdata-file: raceintospace.appdata.xml
 
 finish-args:
     # X11
@@ -104,5 +102,5 @@ modules:
     # Icon should be in different place build system puts it, workaround
     # .xpm icons are unsupported
       post-install:
-        - install -D /app/share/pixmaps/raceintospace.png /app/share/icons/hicolor/128x128/apps/org.raceintospace.Raceintospace.png
-        - sed -e 's/^Icon=raceintospace/Icon=org.raceintospace.Raceintospace/' -i /app/share/applications/*.desktop
+        - install -D /app/share/pixmaps/raceintospace.png /app/share/icons/hicolor/128x128/apps/io.github.raceintospace.Raceintospace.png
+        - sed -e 's/^Icon=raceintospace/Icon=io.github.raceintospace.Raceintospace/' -i /app/share/applications/*.desktop
