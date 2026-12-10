@@ -1,3 +1,7 @@
 [submodule "vcpkg"]
 	path = vcpkg
 	url = https://github.com/microsoft/vcpkg.git
+
+[submodule "music"]
+	path = .
+	url = https://github.com/raceintospace/raceintospace-nonfree.git
